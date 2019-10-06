@@ -1,6 +1,6 @@
 Pending
 
-- HANDLE DATETIME
+- handle datetime
 - Error Framework
 - Validation framework (ie: id's/names should just allow alphanum chars)
 - implement uuid
