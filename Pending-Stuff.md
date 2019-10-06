@@ -8,7 +8,7 @@ Pending
 - groupers logic
 - schema logic
 - json implementation (input/output)
-- encryption
+- encryption and compression
 - config file should contains :
   - storage path
   - database data files
@@ -20,11 +20,10 @@ Pending
   - Pattern
   - Shortest path
   - Arboles generadores
-- Uuid
+- programability
+- operations (arithmetic, strings, regex?)
 - Auth
-- Schema implementation
-- Encriptacion
-- Desencriptar
 - Backup
-- We b interface
+- Web interface
+- cmd client
 
